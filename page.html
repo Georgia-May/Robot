@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Robot</title>
+  <meta name="author" content="Georgia Betts">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+  <main>
+    <div id="robotContainer">
+        <!--canvas's height and width will be set in javascript-->
+        <canvas id="robotWorld"></canvas>
+        <br>
+        <canvas id="batteryElement"></canvas>
+        <div><p>Number of tasks that can be performed: <div id="tasks">3</div></p>
+        </div>
+        <button id="onOffBtn">OFF</button>
+        <button id="chargeBtn">Charge</button>
+    </div>
+
+    <script src="main.js"></script>
+
+    <article>
+      <section>
+        <h2>Robot Functionalities</h2>
+        <ul>
+          <li>
+            <h3>Left arm click:</h3>
+            <p>When the robot's left arm is clicked it will spin for a few seconds then lower again.</p>
+          </li>
+          <li>
+            <h3>Left side of canvas click:</h3>
+            <p>When the left side of the canvas is clicked, the robot will shoot lasers towards the point where the user clicked.</p>
+          </li>
+          <li>
+            <h3>Right side of canvas click:</h3>
+            <p>When the right side of the canvas is clicked, the robot will move towards the point where the user clicked.</p>
+          </li>
+          <li>
+            <h3>On Off Button</h3>
+            <p>When this button is clicked, the robot (if it is off) will turn on and vice versa.</p>
+            <p>Its off state is where the robot is slumped with its eyes shut and antennas red.</p>
+            <p>Its on state shows the robot with its eyes open and antennas green.</p>
+          </li>
+          <li>
+            <h3>Charge Button</h3>
+            <p>When this button is clicked, the robot will begin charging and this cannot be turned off until the robot is fully charged.</p>
+            <p>Whilst the robot charges it turns itself off.</p>
+            <p>A wire stretches from the bottom right hand corner of the screen to attatched to the robot, only once this is connected does the battery level start increasing.</p>
+            <p>When the wire attatches, a charging symbol appears on the battery.</p>
+            <p>Once the battery is fully charged, the disconnects and shrinks away.</p>
+            <p>When the wire is fully gone, the robot will turn itself back on.</p>
+          </li>
+        </ul>
+      </section>
+      <br>
+      <section>
+        <h2>Screensize Compatability</h2>
+        <p>I have implemented this robot so that when screensize changes, the robot and battery canvas' will adjust to that size.</p>
+        <p>Because when a the canvas is adjusted the robot could become out of frame, when the screen is adjusted and the robot is out of frame it will move back into frame.</p>
+        <p>The robot is already a suitable size for all screen sizes and so doesn't have to change size.</p>
+        <br>
+        <p>This also means that this program will run on a smartphone, desktop, mac, and laptop as all screensizes are compatible.</p>
+      </section>
+    </article>
+  </main>
+</body>
+
+</html>
